@@ -10,6 +10,9 @@
 
 🚀 **主推开源项目**
 *   **[UGAEO](https://github.com/UGooTo/UGAEO)** —— 开源免费的自媒体矩阵分发神器。自带 300+ 大模型算力库，支持微信公众号一键同步至知乎、掘金、小红书等 34 个平台。
+*   **[CanvasX](https://github.com/UGooTo/CanvasX)** —— 开源免费的 AI 无限画布创作工作台。自带 300+ 大模型直连 API-Key，支持 8 大电商平台 17 种规格一键出图、SKU 批量任务，以无限画布打通「图像→视频→剧情」全链路。
+*   **[EditorUG](https://github.com/UGooTo/EditorUG)** —— 开源免费的本地 AI 排版编辑器。无需安装、数据纯本地，支持公众号图文、小红书、头条等多平台一键出文章，并整合 HTML 与飞书云文档的 AI 一键编辑。
+*   **[CreateUG](https://github.com/UGooTo/EditorUG)** —— 本地优先的 AI 社媒内容运营工作台。一根主线串起发现、选题、排期、发布、复盘，帮你想清楚、排明白、查仔细，所有内容都留在同一条骨架上。
 
 🤝 **联系我们**
 *   **邮箱**：dyc@ugooto.cn
