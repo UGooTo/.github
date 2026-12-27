@@ -18,5 +18,5 @@
 *   **邮箱**：dyc@ugooto.cn
 *   **Phoen**：190 06600 5584
 *   **WeChat**：yuguding
-*   ![图片](https://image.zhongzhuan.chat/2026/09/7b00b5226149.png)
+<img src="https://image.zhongzhuan.chat/2026/09/7b00b5226149.png" width="500" />
 *   商务合作与技术交流，欢迎提交 Issues 或通过官网联系我们。
